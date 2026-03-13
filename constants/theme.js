@@ -1,0 +1,61 @@
+export const LightTheme = {
+  bg1: '#dff3ff',
+  bg2: '#efe2ff',
+  bg3: '#fff4de',
+  glassBg: 'rgba(255, 255, 255, 0.5)',
+  glassBgStrong: 'rgba(255, 255, 255, 0.68)',
+  glassBorder: 'rgba(255, 255, 255, 0.78)',
+  glassGradA: 'rgba(255, 255, 255, 0.44)',
+  glassGradB: 'rgba(255, 255, 255, 0.16)',
+  textPrimary: '#1c2433',
+  textSecondary: '#55607a',
+  textMuted: '#7a859f',
+  surfaceStrong: 'rgba(255, 255, 255, 0.78)',
+  cardBg: 'rgba(255, 255, 255, 0.55)',
+  cardBorder: 'rgba(255, 255, 255, 0.7)',
+  navBg: 'rgba(255, 255, 255, 0.38)',
+  chartGrid: 'rgba(0,0,0,0.05)',
+  chartTick: '#8090ad',
+};
+
+export const DarkTheme = {
+  bg1: '#0b1220',
+  bg2: '#121b2f',
+  bg3: '#1a2540',
+  glassBg: 'rgba(16, 25, 41, 0.74)',
+  glassBgStrong: 'rgba(20, 31, 51, 0.86)',
+  glassBorder: 'rgba(132, 153, 193, 0.28)',
+  glassGradA: 'rgba(113, 145, 206, 0.2)',
+  glassGradB: 'rgba(26, 39, 62, 0.35)',
+  textPrimary: '#e9f0ff',
+  textSecondary: '#bcc8e6',
+  textMuted: '#98a8cc',
+  surfaceStrong: 'rgba(19, 30, 50, 0.88)',
+  cardBg: 'rgba(20, 31, 51, 0.72)',
+  cardBorder: 'rgba(132, 153, 193, 0.25)',
+  navBg: 'rgba(16, 25, 41, 0.85)',
+  chartGrid: 'rgba(255,255,255,0.06)',
+  chartTick: '#98a8cc',
+};
+
+export const AccentColors = {
+  blue: '#3a7bff',
+  green: '#0da56f',
+  red: '#de4b59',
+  amber: '#f59e0b',
+  purple: '#7b4dff',
+  cyan: '#06a5c7',
+  pink: '#e649b4',
+  occupancy: '#7c3aed',
+};
+
+export const AccentBg = {
+  blue: 'rgba(58, 123, 255, 0.18)',
+  green: 'rgba(13, 165, 111, 0.18)',
+  red: 'rgba(222, 75, 89, 0.18)',
+  amber: 'rgba(245, 158, 11, 0.20)',
+  purple: 'rgba(123, 77, 255, 0.18)',
+  cyan: 'rgba(6, 165, 199, 0.18)',
+  pink: 'rgba(230, 73, 180, 0.18)',
+  occupancy: 'rgba(160, 92, 255, 0.20)',
+};
